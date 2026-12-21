@@ -20,7 +20,24 @@ ol{
      span{
        background:#12312333;
        min-width:170px;
-       max-width:fit-content;
+       max-width:170px;
+       overflow:hidden;
+       overflow-x:auto;
+     }
+     span::-webkit-scrollbar{
+      height:2px;
+      background:lightgrey;
+      
+     }
+     span::-webkit-scrollbar-track{
+      
+      background:dimgrey;
+      
+     }
+     span::-webkit-scrollbar-thumb{
+      
+      background:lightgrey;
+      cursor:pointer;
      }
      .value{color:lightgrey}
   }
