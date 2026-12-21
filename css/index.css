@@ -5,6 +5,23 @@
 body{
   background:#12312355;
 }
+
 ol{
-  font-size:1rem;
+  margin:15px;
+  padding:15px;
+  li{
+     font-size:20px;
+     margin:5px 40px;
+     padding:5px 3px;
+     background:#12312311;
+     display:flex;
+     justify-content:space-between;
+     align-items:center;
+     span{
+       background:#12312333;
+       width:170px;
+       
+     }
+     .value{color:lightgrey}
+  }
 }
