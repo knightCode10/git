@@ -56,3 +56,60 @@ ol{
      .value{color:lightgrey;background:green; font-size:20px;}
   }
 }
+
+fieldset{
+   background:lightgreen;
+   legend{
+     color:#234456;
+     background:lightgreen;
+     padding:3px;
+     
+   }
+}
+ul{
+  max-width:380px;
+  margin:5px;
+  margin-top:10px;
+  padding:5px;
+  border:1px solid lightgreen;
+  li{
+     font-size:16px;
+     margin:2px;
+     padding:2px;
+     background:#12312311;
+     display:flex;
+     justify-content:space-between;
+     align-items:center;
+     border-bottom:1px solid green;
+     color:navy;
+     span{
+        font-size:18px;
+       background:#12312333;
+       min-width:170px;
+       max-width:170px;
+       min-height:25px;
+       max-height:25px;
+       overflow:hidden;
+       overflow:auto;
+       color:lightgreen;
+       padding:1px;
+     }
+     span::-webkit-scrollbar{
+      height:4px;
+      width:4px;
+      background:lightgrey;
+      
+     }
+     span::-webkit-scrollbar-track{
+      
+      background:dimgrey;
+      
+     }
+     span::-webkit-scrollbar-thumb{
+      
+      background:lightgrey;
+      cursor:pointer;
+     }
+     .value{color:lightgrey;background:green; font-size:20px;}
+  }
+}
