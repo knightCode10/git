@@ -9,7 +9,7 @@
 <body>
  
   <ol>
-     <fieldset>
+     <fieldset class='fields'>
         <legend>GIT CONTENTS</legend>
         <ul>
            <li>START GIT</li>
@@ -17,15 +17,67 @@
            <li>LOCAL REPO</li>
            <li>CREATE REMOTE REPO</li>
            <li>SEND TO REMOTE</li>
+           <li>CREATE BRANCH</li>
+           <li>MERGE MAIN & BRANCH</li>
+           <li>DELETE BRANCH</li>
         </ul>
      </fieldset>
-    <li> <span class="code"><a href="https://docs.github.com/en/get-started/using-git/about-git">GIT DOC</a></span></li>
-    <li> <span class="code">git init</span><span class="value">start git</span></li>
-    <li> <span class="code">git add</span><span class="value">send to working area</span></li>
-    <li> <span class="code">git commit -m "msg"</span><span class="value">send to local repo</span></li>
-    <li> <span class="code">git remote add origin https://github.com/knightCode10/git.git</span>
-        <span class="value">link to remote repo</span></li>
-    <li> <span class="code">git push origin main</span><span class="value">send to remote repo</span></li>
+      <li> <span class="code"><a href="https://docs.github.com/en/get-started/using-git/about-git">GIT DOC</a></span></li>
+    <fieldset class='fields'>
+  
+      <li> 
+        <span class="code">To start git</span>
+        <span class="value">git init</span></li>
+      <li> <span class="code">To send to working area</span>
+           <span class="value">git add</span></li>
+      <li> 
+            <span class="code">
+             To send to local repo
+            </span>
+            <span class="value">
+             git commit -m "msg"
+            </span>
+       </li>
+      <li> <span class="code">
+           To link to remote repo
+          </span>
+         <span class="value">git remote add origin https://github.com/knightCode10/git.git</span>
+       </li>
+      <li> <span class="code">To send to remote repo </span>
+          <span class="value">git push origin main</span></li>
+      <li> <span class="code">
+           To create branch
+           
+          </span><span class="value">git switch -c branch-name</span></li>
+      <li> <span class="code">To merge branch to main</span>
+          <span class="value">git merge branch-name</span></li>
+      <li> <span class="code">
+            To delete branch locally
+            </span><span class="value">git branch -d branch-name</span></li>
+      <li> <span class="code">To delete branch remotally</span><span class="value">
+           git push origin --delete branch-name
+           </span></li>
+   </fieldset>
   </ol>
+  <script>
+       
+       const items = document.querySelectorAll('.code');
+       //items.forEach((el) => el.classList.add('active'));
+      items.forEach((el) => {
+         //el.classList.add('active');
+         el.addEventListener('click',()=>{
+            el.classList.add('coder');
+            setTimeout(()=>{el.classList.remove('coder')},5000);
+         });
+      });
+
+      /*const values = document.querySelectorAll('.code');
+      values.forEach((el) => {
+        
+         setTimeout(()=>{el.classList.remove('coder')},3000);
+            
+         
+      });*/
+  </script>
 </body>
 </html>
