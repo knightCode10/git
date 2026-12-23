@@ -52,7 +52,7 @@ const gittxt = [
   "To view status of files in remote repo",
   "To remove files from local repo",
   "To remove files from remote repo",
-  "To remove untracked files from local repo",
+  "To remove untracked  from local repo",
   
 
 ];
