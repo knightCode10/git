@@ -18,31 +18,36 @@ ol{
      cursor:pointer;
      min-width:380px;
      max-width:380px;
-    min-height:43px;
-       max-height:43px;
+     min-height:43px;
+     max-height:43px;
      display:flex;
      justify-content:start;
      align-items:center;
-     border-bottom:2px solid green;
+     border-bottom:1px solid green;
      .code{
-       
-       font-size:17px;
+       border-bottom:1px solid green;
+       display:flex;
+       align-items:center;
+       font-size:19px;
        min-width:100%;
        max-width:100%;
        min-height:43px;
        max-height:43px;
+       text-indent:25px;
        color:#000;
        font-weight:bold;
        z-index:1;
        overflow:hidden;
      }
-     .coder{
-       
-       font-size:17px;
+     .coder{  
+       display:flex;
+       align-items:center;
+       font-size:19px;
        min-width:0%;
        max-width:0%;
        min-height:0%;
        max-height:0%;
+        
        color:#000;
        font-weight:bold;
        z-index:1;
@@ -56,31 +61,27 @@ ol{
       
      }
      span::-webkit-scrollbar-track{
-      
       background:dimgrey;
-      
      }
      span::-webkit-scrollbar-thumb{
-      
       background:lightgrey;
       cursor:pointer;
      }
      
      .value{
+       border-bottom:1px solid lightgreen;
+       display:flex;
+       align-items:center;
        color:lightgrey;
        background:green; 
-       
        z-index:0;
-
-
-font-size:17px;
+       font-size:19px;
        min-width:100%;
        max-width:100%;
        min-height:43px;
        max-height:43px;
-       
+       text-indent:25px;
        font-weight:bold;
-      
        overflow:hidden;
      }
      
@@ -119,11 +120,20 @@ fieldset{
      .fields::-webkit-scrollbar-track{
       
       background:dimgrey;
-      
+      background:lightgreen;
      }
      .fields::-webkit-scrollbar-thumb{
+       background:lightgrey;
+      background:lightgreen;
+      border:1px solid navy;
+      cursor:pointer; 
+      border-radius:25px;
+     }
+     
+     .fields::-webkit-scrollbar-thumb:hover{
+       background:green;
       
-      background:lightgrey;
+      border:1px solid lightgreen;
       cursor:pointer;
      }
 
@@ -143,7 +153,20 @@ ul{
      align-items:center;
      border-bottom:1px solid green;
      color:navy;
-     
+     min-width:100%;
+     max-width:100%;
+     display:inline-block;
      
   }
+}
+a{
+    color:lightgreen;
+    text-decoration:none;
+    background:#123;
+    min-width:100%;
+    max-width:100%;
+    display:inline-block;
+    border:1px solid green;
+    font-size:32px;
+    text-indent:25px;
 }
