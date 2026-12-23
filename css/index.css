@@ -143,24 +143,25 @@ fieldset{
 
 ul{
   max-width:380px;
-  margin:5px;
-  margin-top:10px;
-  padding:5px;
+  max-height:150px;
+  margin:10px;
+  border-bottom:22px solid lightgreen;
+  padding:2px;
   border:1px solid lightgreen;
   li{
      font-size:16px;
-     margin:2px;
-     padding:2px;
-     background:#12312311;
+     background:#12312355;
      display:flex;
-     justify-content:space-between;
      align-items:center;
      border-bottom:1px solid green;
-     color:navy;
+     color:#123;
      min-width:100%;
      max-width:100%;
      display:inline-block;
-     
+     border:1px solid #123;
+     margin-bottom:2px;
+     padding-top:12px;
+     text-indent:25px;
   }
 }
 a{

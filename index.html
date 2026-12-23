@@ -4,10 +4,8 @@
 <meta charset='utf-8'>
 <link rel="stylesheet" href="css/index.css">
 <title>Branch Test</title>
-
 </head>
 <body>
-
   <ol>
      <fieldset class='fields'>
         <legend>GIT CONTENTS</legend>
@@ -27,8 +25,8 @@
   </ol>
   
  <script>
-     const listfather =document.getElementById('contentsList');
-     const contents=[
+     const listfather =document.getElementById('contentsList'),
+           contents=[
           'START GIT',
           'WORK AREA',
           'LOCAL REPO',
@@ -47,9 +45,6 @@
 
  <script>
      const gitfather =document.getElementById('gitList');
-
-
-
      const gittxt=[
           'To start git',
           'To send to working area',
@@ -60,9 +55,9 @@
           'To merge branch to main',
           'To delete branch locally',
           'To clone an existing repo'
-     ];
+          ];
 
- const gitcode=[
+    const gitcode=[
           'git init',
           'git add',
           'git commit -m "msg"',
@@ -71,25 +66,24 @@
           'git switch -c branch-name',
           'git merge branch-name',
           'git push origin --delete branch-name',
-          'git clone URL'];
+          'git clone URL'
+          ];
 
 
 
-      gittxt.forEach((item,index)=>{
-           let list=document.createElement('li');
-           let txtSpan=document.createElement('span');
-           let codeSpan=document.createElement('span');
+           gittxt.forEach((item,index)=>{
+           let list=document.createElement('li'),
+               txtSpan=document.createElement('span'),
+               codeSpan=document.createElement('span');
                txtSpan.className='code';
                codeSpan.className='value';
                gitfather.appendChild(list);
                list.appendChild(txtSpan);
-               
                txtSpan.textContent=item;
                codeSpan.textContent=gitcode[index];
                if(codeSpan.textContent==='git clone URL') codeSpan.title='git clone https://github.com/knightCode10/code';
                list.appendChild(codeSpan);
-               
-      });
+           });
  </script>
 
 <script>
