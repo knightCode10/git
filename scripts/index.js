@@ -12,7 +12,13 @@ const listfather = document.getElementById("contentsList"),
     "UNDO IN WORKING AREA",
     "CHANGE FILE NAME",
     "DELETE FILE BY FORCE",
-    "UNTRACK FILE WITHOUT DELETING"
+    "UNTRACK FILE WITHOUT DELETING",
+    "VIEW GIT STATUS",
+    "VIEW GIT LOG",
+    "VIEW GIT DIFF",
+    "STATUS OF FILES IN WORKING AREA",
+    "STATUS OF FILES IN LOCAL REPO",
+    "STATUS OF FILES IN REMOTE REPO"
   ];
 contents.forEach((item) => {
   let list = document.createElement("li");
@@ -34,7 +40,13 @@ const gittxt = [
   "To undo work in working area",
   "To change file name",
   "To force delete file",
-  "To untrack file without deleting"
+  "To untrack file without deleting",
+  "To view git status",
+  "To view git log",
+  "To view git diff",
+  "To view status of files in working area",
+  "To view status of files in local repo",
+  "To view status of files in remote repo"
 ];
 
 const gitcode = [
@@ -50,7 +62,13 @@ const gitcode = [
   "git restore filename",
   "git mv oldname newname",
   "git rm -f filename",
-  "git rm --cached filename"
+  "git rm --cached filename",
+  "git status",
+  "git log",
+  "git diff",
+  "git diff --staged",
+  "git log --stat",
+  "git log origin/main"
 ];
 
 gittxt.forEach((item, index) => {
