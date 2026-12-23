@@ -9,7 +9,9 @@
           'MERGE MAIN & BRANCH',
           'DELETE BRANCH',
           'CLONE AN EXISTING REPO',
-          'UNDO IN WORKING AREA'
+          'UNDO IN WORKING AREA',
+          'CHANGE FILE NAME',
+          'DELETE FILE BY FORCE'
           ];
       contents.forEach((item)=>{
            let list=document.createElement('li');
@@ -28,7 +30,9 @@
           'To merge branch to main',
           'To delete branch locally',
           'To clone an existing repo',
-          'To undo work in working area'
+          'To undo work in working area',
+          'To change file name',
+          'To force delete file'
           ];
 
     const gitcode=[
@@ -41,7 +45,9 @@
           'git merge branch-name',
           'git push origin --delete branch-name',
           'git clone URL',
-          'git restore filename'
+          'git restore filename',
+          'git mv oldname newname',
+          'git rm -f filename'
           ];
 
            gittxt.forEach((item,index)=>{
