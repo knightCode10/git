@@ -1,103 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>
-<meta charset='utf-8'>
-<link rel="stylesheet" href="css/index.css">
-<title>Branch Test</title>
-</head>
-<body>
-  <ol>
-     <fieldset class='fields'>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="css/index.css" />
+    <title>Branch Test</title>
+  </head>
+  <body>
+    <ol>
+      <fieldset class="fields">
         <legend>GIT CONTENTS</legend>
-        <ul id='contentsList'></ul>
-     </fieldset>
-      <li> 
+        <ul id="contentsList"></ul>
+      </fieldset>
+      <li>
         <a href="https://docs.github.com/en/get-started/using-git/about-git">
-           GIT DOC
+          GIT DOC
         </a>
       </li>
       <li>
-	<a href="https://git-scm.com/cheat-sheet.pdf">
-           CHEAT-SHEET
-        </a>
+        <a href="https://git-scm.com/cheat-sheet.pdf"> CHEAT-SHEET </a>
       </li>
-    <fieldset class='fields' id='gitList'></fieldset>
-  </ol>
-  <script src='scripts/index.js'></script>
-
-  <!--
- <script>
-     const listfather =document.getElementById('contentsList'),
-           contents=[
-          'START GIT',
-          'WORK AREA',
-          'LOCAL REPO',
-          'CREATE REMOTE REPO',
-          'SEND TO REMOTE',
-          'CREATE BRANCH',
-          'MERGE MAIN & BRANCH',
-          'DELETE BRANCH',
-          'CLONE AN EXISTING REPO'];
-      contents.forEach((item)=>{
-           let list=document.createElement('li');
-               list.textContent=item;
-               listfather.appendChild(list);
-      });
- </script>
-
- <script>
-     const gitfather =document.getElementById('gitList');
-     const gittxt=[
-          'To start git',
-          'To send to working area',
-          'To send to local repo',
-          'To link to remote repo',
-          'To send to remote repo',
-          'To create branch',
-          'To merge branch to main',
-          'To delete branch locally',
-          'To clone an existing repo'
-          ];
-
-    const gitcode=[
-          'git init',
-          'git add',
-          'git commit -m "msg"',
-          'git remote add origin https://github.com/knightCode10/git.git',
-          'git push origin main',
-          'git switch -c branch-name',
-          'git merge branch-name',
-          'git push origin --delete branch-name',
-          'git clone URL'
-          ];
-
-
-
-           gittxt.forEach((item,index)=>{
-           let list=document.createElement('li'),
-               txtSpan=document.createElement('span'),
-               codeSpan=document.createElement('span');
-               txtSpan.className='code';
-               codeSpan.className='value';
-               gitfather.appendChild(list);
-               list.appendChild(txtSpan);
-               txtSpan.textContent=item;
-               codeSpan.textContent=gitcode[index];
-               if(codeSpan.textContent==='git clone URL') codeSpan.title='git clone https://github.com/knightCode10/code';
-               list.appendChild(codeSpan);
-           });
- </script>
-
-<script>
-      const items = document.querySelectorAll('.code');
-      items.forEach((el) => {     
-         el.addEventListener('click',()=>{
-            el.classList.add('coder');
-            setTimeout(()=>{el.classList.remove('coder')},5000);
-         });
-      });
-
-  </script>
--->
-</body>
+      <fieldset class="fields" id="gitList"></fieldset>
+    </ol>
+    <script src="scripts/index.js"></script>
+  </body>
 </html>

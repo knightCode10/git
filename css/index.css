@@ -1,178 +1,185 @@
-*{
-  padding:0;
-  margin:0;
-  box-sizing:border-box;
-}
-body{
-  background:#123123;
-  display:flex;
-  justify-content:center;
-  align-items:center;
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
-ol{
-  background:#123;
-  max-width:380px;
-  padding:5px;
-  margin-top:10px;
-  border:1px solid lightgreen;
-  li{
-     cursor:pointer;
-     min-width:380px;
-     max-width:380px;
-     min-height:43px;
-     max-height:43px;
-     display:flex;
-     justify-content:start;
-     align-items:center;
-     border-bottom:1px solid green;
-     .code{
-       border-bottom:1px solid green;
-       display:flex;
-       align-items:center;
-       font-size:19px;
-       min-width:100%;
-       max-width:100%;
-       min-height:43px;
-       max-height:43px;
-       text-indent:25px;
-       color:#000;
-       font-weight:bold;
-       z-index:1;
-       overflow:hidden;
-     }
-     .coder{  
-       display:flex;
-       align-items:center;
-       font-size:19px;
-       min-width:0%;
-       max-width:0%;
-       min-height:0%;
-       max-height:0%;
-        
-       color:#000;
-       font-weight:bold;
-       z-index:1;
-       overflow:hidden;
-       cursor:pointer;
-     }
-     span::-webkit-scrollbar{
-      height:4px;
-      width:4px;
-      background:lightgrey;
-      
-     }
-     span::-webkit-scrollbar-track{
-      background:dimgrey;
-     }
-     span::-webkit-scrollbar-thumb{
-      background:lightgrey;
-      cursor:pointer;
-     }
-     
-     .value{
-       border-bottom:1px solid lightgreen;
-       display:flex;
-       align-items:center;
-       color:lightgrey;
-       background:green; 
-       z-index:0;
-       font-size:19px;
-       min-width:100%;
-       max-width:100%;
-       min-height:43px;
-       max-height:43px;
-       text-indent:25px;
-       font-weight:bold;
-       overflow:hidden;
-     }
-     
+body {
+  background: #123123;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ol {
+  background: #123;
+  max-width: 380px;
+  padding: 5px;
+  margin-top: 10px;
+  border: 1px solid lightgreen;
+
+  li {
+    cursor: pointer;
+    min-width: 380px;
+    max-width: 380px;
+    min-height: 43px;
+    max-height: 43px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-bottom: 1px solid green;
+
+    .code {
+      border-bottom: 1px solid green;
+      display: flex;
+      align-items: center;
+      font-size: 19px;
+      min-width: 100%;
+      max-width: 100%;
+      min-height: 43px;
+      max-height: 43px;
+      text-indent: 25px;
+      color: #000;
+      font-weight: bold;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .coder {
+      display: flex;
+      align-items: center;
+      font-size: 19px;
+      min-width: 0%;
+      max-width: 0%;
+      min-height: 0%;
+      max-height: 0%;
+      color: #000;
+      font-weight: bold;
+      z-index: 1;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    span::-webkit-scrollbar {
+      height: 4px;
+      width: 4px;
+      background: lightgrey;
+
+    }
+
+    span::-webkit-scrollbar-track {
+      background: dimgrey;
+    }
+
+    span::-webkit-scrollbar-thumb {
+      background: lightgrey;
+      cursor: pointer;
+    }
+
+    .value {
+      border-bottom: 1px solid lightgreen;
+      display: flex;
+      align-items: center;
+      color: lightgrey;
+      background: green;
+      z-index: 0;
+      font-size: 19px;
+      min-width: 100%;
+      max-width: 100%;
+      min-height: 43px;
+      max-height: 43px;
+      text-indent: 25px;
+      font-weight: bold;
+      overflow: hidden;
+    }
+
   }
 }
 
-fieldset{
-    border:2px solid green;
-   background:lightgreen;
-   legend{
-     color:#234456;
-     background:lightgreen;
-     padding:3px 12px;
-     font-size:22px;
-      border:2px solid green;
-      border-bottom:2px solid lightgreen;
-     margin-bottom:5px;
-   }
-}
+fieldset {
+  border: 2px solid green;
+  background: lightgreen;
 
-.fields{
-
-       min-width:170px;
-       max-width:370px;
-       min-height:225px;
-       max-height:225px;
-       overflow:hidden;
-       overflow-y:auto;
-       
-       padding:1px;
-     }
-     .fields::-webkit-scrollbar{
-      height:16px;
-      width:16px;
-      background:lightgrey;
-      
-     }
-     .fields::-webkit-scrollbar-track{
-      
-      background:dimgrey;
-      background:lightgreen;
-     }
-     .fields::-webkit-scrollbar-thumb{
-       background:lightgrey;
-      background:lightgreen;
-      border:1px solid navy;
-      cursor:pointer; 
-      border-radius:25px;
-     }
-     
-     .fields::-webkit-scrollbar-thumb:hover{
-       background:green;
-      
-      border:1px solid lightgreen;
-      cursor:pointer !important;
-     }
-
-ul{
-  max-width:380px;
-  max-height:150px;
-  margin:10px;
-  border-bottom:22px solid lightgreen;
-  padding:2px;
-  border:1px solid lightgreen;
-  li{
-     font-size:16px;
-     background:#12312355;
-     display:flex;
-     align-items:center;
-     border-bottom:1px solid green;
-     color:#123;
-     min-width:100%;
-     max-width:100%;
-     display:inline-block;
-     border:1px solid #123;
-     margin-bottom:2px;
-     padding-top:12px;
-     text-indent:25px;
+  legend {
+    color: #234456;
+    background: lightgreen;
+    padding: 3px 12px;
+    font-size: 22px;
+    border: 2px solid green;
+    border-bottom: 2px solid lightgreen;
+    margin-bottom: 5px;
   }
 }
-a{
-    color:lightgreen;
-    text-decoration:none;
-    background:#123;
-    min-width:98%;
-    max-width:98%;
-    display:inline-block;
-    border:1px solid green;
-    font-size:32px;
-    text-indent:25px;
-   
+
+.fields {
+  min-width: 170px;
+  max-width: 370px;
+  min-height: 225px;
+  max-height: 225px;
+  overflow: hidden;
+  overflow-y: auto;
+  padding: 1px;
+}
+
+.fields::-webkit-scrollbar {
+  height: 16px;
+  width: 16px;
+  background: lightgrey;
+}
+
+.fields::-webkit-scrollbar-track {
+  background: dimgrey;
+  background: lightgreen;
+}
+
+.fields::-webkit-scrollbar-thumb {
+  background: lightgrey;
+  background: lightgreen;
+  border: 1px solid navy;
+  cursor: pointer;
+  border-radius: 25px;
+}
+
+.fields::-webkit-scrollbar-thumb:hover {
+  background: green;
+  border: 1px solid lightgreen;
+  cursor: pointer !important;
+}
+
+ul {
+  max-width: 380px;
+  max-height: 150px;
+  margin: 10px;
+  border-bottom: 22px solid lightgreen;
+  padding: 2px;
+  border: 1px solid lightgreen;
+
+  li {
+    font-size: 16px;
+    background: #12312355;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid green;
+    color: #123;
+    min-width: 100%;
+    max-width: 100%;
+    display: inline-block;
+    border: 1px solid #123;
+    margin-bottom: 2px;
+    padding-top: 12px;
+    text-indent: 25px;
+  }
+}
+
+a {
+  color: lightgreen;
+  text-decoration: none;
+  background: #123;
+  min-width: 98%;
+  max-width: 98%;
+  display: inline-block;
+  border: 1px solid green;
+  font-size: 32px;
+  text-indent: 25px;
+
 }
