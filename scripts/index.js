@@ -21,7 +21,7 @@ const listfather = document.getElementById("contentsList"),
     "STATUS OF FILES IN REMOTE REPO",
     "RMOVING FILES FROM LOCAL REPO",
     "RMOVING FILES FROM REMOTE REPO",
-    "REMOVING UNTRACKED  FROM LOCAL REPO",
+    "REMOVE UNTRACKED -> LOCAL REPO",
   ];
 contents.forEach((item) => {
   let list = document.createElement("li");
