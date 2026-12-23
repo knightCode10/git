@@ -12,6 +12,7 @@ const listfather = document.getElementById("contentsList"),
     "UNDO IN WORKING AREA",
     "CHANGE FILE NAME",
     "DELETE FILE BY FORCE",
+    "UNTRACK FILE WITHOUT DELETING"
   ];
 contents.forEach((item) => {
   let list = document.createElement("li");
@@ -33,6 +34,7 @@ const gittxt = [
   "To undo work in working area",
   "To change file name",
   "To force delete file",
+  "To untrack file without deleting"
 ];
 
 const gitcode = [
@@ -48,6 +50,7 @@ const gitcode = [
   "git restore filename",
   "git mv oldname newname",
   "git rm -f filename",
+  "git rm --cached filename"
 ];
 
 gittxt.forEach((item, index) => {
