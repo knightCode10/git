@@ -20,6 +20,8 @@
            <li>CREATE BRANCH</li>
            <li>MERGE MAIN & BRANCH</li>
            <li>DELETE BRANCH</li>
+           <hr>
+           <li>CLONE AN EXISTING REPO</li>
         </ul>
      </fieldset>
       <li> 
@@ -47,25 +49,59 @@
              git commit -m "msg"
             </span>
        </li>
-      <li> <span class="code">
+      <li> 
+         <span class="code">
            To link to remote repo
           </span>
-         <span class="value">git remote add origin https://github.com/knightCode10/git.git</span>
+         <span class="value">
+           git remote add origin https://github.com/knightCode10/git.git
+         </span>
        </li>
-      <li> <span class="code">To send to remote repo </span>
-          <span class="value">git push origin main</span></li>
-      <li> <span class="code">
-           To create branch
-           
-          </span><span class="value">git switch -c branch-name</span></li>
-      <li> <span class="code">To merge branch to main</span>
-          <span class="value">git merge branch-name</span></li>
-      <li> <span class="code">
+      <li> 
+          <span class="code">
+             To send to remote repo 
+          </span>
+          <span class="value">
+             git push origin main
+          </span>
+      </li>
+      <li> 
+          <span class="code">
+            To create branch
+          </span>
+          <span class="value">
+             git switch -c branch-name
+          </span>
+      </li>
+      <li> 
+          <span class="code">
+            To merge branch to main
+          </span>
+          <span class="value">
+             git merge branch-name
+          </span>
+      </li>
+      <li> 
+          <span class="code">
             To delete branch locally
-            </span><span class="value">git branch -d branch-name</span></li>
-      <li> <span class="code">To delete branch remotally</span><span class="value">
-           git push origin --delete branch-name
-           </span></li>
+          </span>
+          <span class="value">
+            git branch -d branch-name
+          </span>
+      </li>
+      <li> 
+           <span class="code">
+             To delete branch remotally
+           </span>
+           <span class="value">
+             git push origin --delete branch-name
+           </span>
+      </li>
+
+      <li> 
+           <span class="code">To clone an existing repo</span>
+           <span class="value" title="git clone https://github.com/knightCode10/code">git clone \URL\ </span>
+      </li>
    </fieldset>
   </ol>
   <script>
