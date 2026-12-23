@@ -11,7 +11,9 @@ body{
 }
 
 ol{
+  background:#123;
   max-width:380px;
+  padding:5px;
   margin-top:10px;
   border:1px solid lightgreen;
   li{
@@ -89,19 +91,21 @@ ol{
 }
 
 fieldset{
-    
+    border:2px solid green;
    background:lightgreen;
    legend{
      color:#234456;
      background:lightgreen;
-     padding:3px;
-     
+     padding:3px 12px;
+     font-size:22px;
+      border:2px solid green;
+      border-bottom:2px solid lightgreen;
+     margin-bottom:5px;
    }
 }
 
 .fields{
-        
-       
+
        min-width:170px;
        max-width:370px;
        min-height:225px;
@@ -134,7 +138,7 @@ fieldset{
        background:green;
       
       border:1px solid lightgreen;
-      cursor:pointer;
+      cursor:pointer !important;
      }
 
 ul{
@@ -163,10 +167,11 @@ a{
     color:lightgreen;
     text-decoration:none;
     background:#123;
-    min-width:100%;
-    max-width:100%;
+    min-width:98%;
+    max-width:98%;
     display:inline-block;
     border:1px solid green;
     font-size:32px;
     text-indent:25px;
+   
 }

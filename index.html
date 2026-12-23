@@ -7,22 +7,11 @@
 
 </head>
 <body>
- 
+
   <ol>
      <fieldset class='fields'>
         <legend>GIT CONTENTS</legend>
-        <ul>
-           <li>START GIT</li>
-           <li>WORK AREA</li>
-           <li>LOCAL REPO</li>
-           <li>CREATE REMOTE REPO</li>
-           <li>SEND TO REMOTE</li>
-           <li>CREATE BRANCH</li>
-           <li>MERGE MAIN & BRANCH</li>
-           <li>DELETE BRANCH</li>
-           <hr>
-           <li>CLONE AN EXISTING REPO</li>
-        </ul>
+        <ul id='contentsList'></ul>
      </fieldset>
       <li> 
         <a href="https://docs.github.com/en/get-started/using-git/about-git">
@@ -34,95 +23,84 @@
            CHEAT-SHEET
         </a>
       </li>
-    <fieldset class='fields'>
-  
-      <li> 
-        <span class="code">To start git</span>
-        <span class="value">git init</span></li>
-      <li> <span class="code">To send to working area</span>
-           <span class="value">git add</span></li>
-      <li> 
-            <span class="code">
-             To send to local repo
-            </span>
-            <span class="value">
-             git commit -m "msg"
-            </span>
-       </li>
-      <li> 
-         <span class="code">
-           To link to remote repo
-          </span>
-         <span class="value">
-           git remote add origin https://github.com/knightCode10/git.git
-         </span>
-       </li>
-      <li> 
-          <span class="code">
-             To send to remote repo 
-          </span>
-          <span class="value">
-             git push origin main
-          </span>
-      </li>
-      <li> 
-          <span class="code">
-            To create branch
-          </span>
-          <span class="value">
-             git switch -c branch-name
-          </span>
-      </li>
-      <li> 
-          <span class="code">
-            To merge branch to main
-          </span>
-          <span class="value">
-             git merge branch-name
-          </span>
-      </li>
-      <li> 
-          <span class="code">
-            To delete branch locally
-          </span>
-          <span class="value">
-            git branch -d branch-name
-          </span>
-      </li>
-      <li> 
-           <span class="code">
-             To delete branch remotally
-           </span>
-           <span class="value">
-             git push origin --delete branch-name
-           </span>
-      </li>
-
-      <li> 
-           <span class="code">To clone an existing repo</span>
-           <span class="value" title="git clone https://github.com/knightCode10/code">git clone \URL\ </span>
-      </li>
-   </fieldset>
+    <fieldset class='fields' id='gitList'></fieldset>
   </ol>
-  <script>
-       
-       const items = document.querySelectorAll('.code');
-       //items.forEach((el) => el.classList.add('active'));
-      items.forEach((el) => {
-         //el.classList.add('active');
+  
+ <script>
+     const listfather =document.getElementById('contentsList');
+     const contents=[
+          'START GIT',
+          'WORK AREA',
+          'LOCAL REPO',
+          'CREATE REMOTE REPO',
+          'SEND TO REMOTE',
+          'CREATE BRANCH',
+          'MERGE MAIN & BRANCH',
+          'DELETE BRANCH',
+          'CLONE AN EXISTING REPO'];
+      contents.forEach((item)=>{
+           let list=document.createElement('li');
+               list.textContent=item;
+               listfather.appendChild(list);
+      });
+ </script>
+
+ <script>
+     const gitfather =document.getElementById('gitList');
+
+
+
+     const gittxt=[
+          'To start git',
+          'To send to working area',
+          'To send to local repo',
+          'To link to remote repo',
+          'To send to remote repo',
+          'To create branch',
+          'To merge branch to main',
+          'To delete branch locally',
+          'To clone an existing repo'
+     ];
+
+ const gitcode=[
+          'git init',
+          'git add',
+          'git commit -m "msg"',
+          'git remote add origin https://github.com/knightCode10/git.git',
+          'git push origin main',
+          'git switch -c branch-name',
+          'git merge branch-name',
+          'git push origin --delete branch-name',
+          'git clone URL'];
+
+
+
+      gittxt.forEach((item,index)=>{
+           let list=document.createElement('li');
+           let txtSpan=document.createElement('span');
+           let codeSpan=document.createElement('span');
+               txtSpan.className='code';
+               codeSpan.className='value';
+               gitfather.appendChild(list);
+               list.appendChild(txtSpan);
+               
+               txtSpan.textContent=item;
+               codeSpan.textContent=gitcode[index];
+               if(codeSpan.textContent==='git clone URL') codeSpan.title='git clone https://github.com/knightCode10/code';
+               list.appendChild(codeSpan);
+               
+      });
+ </script>
+
+<script>
+      const items = document.querySelectorAll('.code');
+      items.forEach((el) => {     
          el.addEventListener('click',()=>{
             el.classList.add('coder');
             setTimeout(()=>{el.classList.remove('coder')},5000);
          });
       });
 
-      /*const values = document.querySelectorAll('.code');
-      values.forEach((el) => {
-        
-         setTimeout(()=>{el.classList.remove('coder')},3000);
-            
-         
-      });*/
   </script>
 </body>
 </html>
