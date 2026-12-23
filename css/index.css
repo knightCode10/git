@@ -95,11 +95,13 @@ ol {
 
   }
 }
-
+#gitList{
+margin-top: 40px;
+}
 fieldset {
   border: 2px solid green;
   background: lightgreen;
-
+  
   legend {
     color: #234456;
     background: lightgreen;
@@ -181,5 +183,5 @@ a {
   border: 1px solid green;
   font-size: 32px;
   text-indent: 25px;
-
+  margin-top: 40px;
 }
