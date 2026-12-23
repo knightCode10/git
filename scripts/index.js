@@ -18,7 +18,10 @@ const listfather = document.getElementById("contentsList"),
     "VIEW GIT DIFF",
     "STATUS OF FILES IN WORKING AREA",
     "STATUS OF FILES IN LOCAL REPO",
-    "STATUS OF FILES IN REMOTE REPO"
+    "STATUS OF FILES IN REMOTE REPO",
+    "RMOVING FILES FROM LOCAL REPO",
+    "RMOVING FILES FROM REMOTE REPO",
+    "REMOVING UNTRACKED FILES FROM LOCAL REPO",
   ];
 contents.forEach((item) => {
   let list = document.createElement("li");
@@ -46,7 +49,12 @@ const gittxt = [
   "To view git diff",
   "To view status of files in working area",
   "To view status of files in local repo",
-  "To view status of files in remote repo"
+  "To view status of files in remote repo",
+  "To remove files from local repo",
+  "To remove files from remote repo",
+  "To remove untracked files from local repo",
+  
+
 ];
 
 const gitcode = [
@@ -68,7 +76,11 @@ const gitcode = [
   "git diff",
   "git diff --staged",
   "git log --stat",
-  "git log origin/main"
+  "git log origin/main",
+  "git rm filename",
+  "git push origin --delete filename",
+  "git clean -fd"
+ 
 ];
 
 gittxt.forEach((item, index) => {
